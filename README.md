@@ -51,31 +51,19 @@ I don't just prompt models, I build the harness around them: the rules, memory, 
 
 **Languages**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,ts,js,python,swift,bash,html,css&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=php,ts,js,python,swift,bash,html,css&theme=light" alt="PHP, TypeScript, JavaScript, Python, Swift, Bash, HTML, CSS" />
-</picture>
+<img src="https://skillicons.dev/icons?i=php,ts,js,python,swift,bash,html,css&theme=dark" alt="PHP, TypeScript, JavaScript, Python, Swift, Bash, HTML, CSS" />
 
 **Backend**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=laravel,nodejs,django,fastapi&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=laravel,nodejs,django,fastapi&theme=light" alt="Laravel, Node.js, Django, FastAPI" />
-</picture>
+<img src="https://skillicons.dev/icons?i=laravel,nodejs,django,fastapi&theme=dark" alt="Laravel, Node.js, Django, FastAPI" />
 
 **Frontend**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue,react,nextjs,astro,tailwind,pinia,vite&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=vue,react,nextjs,astro,tailwind,pinia,vite&theme=light" alt="Vue, React, Next.js, Astro, Tailwind CSS, Pinia, Vite" />
-</picture>
+<img src="https://skillicons.dev/icons?i=vue,react,nextjs,astro,tailwind,pinia,vite&theme=dark" alt="Vue, React, Next.js, Astro, Tailwind CSS, Pinia, Vite" />
 
 **Data and infrastructure**
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,githubactions,vercel,git&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,githubactions,vercel,git&theme=light" alt="PostgreSQL, MySQL, Redis, Docker, GitHub Actions, Vercel, Git" />
-</picture>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,githubactions,vercel,git&theme=dark" alt="PostgreSQL, MySQL, Redis, Docker, GitHub Actions, Vercel, Git" />
 
 ## GitHub activity
 
