@@ -42,19 +42,6 @@ I don't just prompt models, I build the harness around them: the rules, memory, 
   <a href="https://composio.dev"><img src="https://img.shields.io/badge/Composio-1F8F4E?style=for-the-badge" alt="Composio" /></a>
 </p>
 
-```mermaid
-flowchart LR
-    me([Me]) --> profiles
-    subgraph harness [My agent harness]
-        rules[Shared rules and skills] --> profiles[Isolated agent profiles]
-        memory[(Layered memory)] <--> profiles
-        profiles --> guards{Guardrail hooks}
-    end
-    models[Claude and OpenAI models] <--> profiles
-    guards --> tools[Apps through MCP]
-    guards --> code[Code and products]
-```
-
 - **Isolated profiles:** each agent has its own rules, memory, sessions and app access, so contexts never mix.
 - **Memory that lasts:** architecture, decisions and handoffs live in each repo, where Hermes, Claude Code and Codex can all read them.
 - **Rules as code:** behavior, skills and config are versioned in git and built into every profile.
