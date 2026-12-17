@@ -26,9 +26,32 @@ I also own [Mucamas Costa Rica](https://mucamas.cr/), a cleaning company.
 
 ## Tech I build with
 
+**Languages**
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=laravel,php,vue,ts,tailwind,swift,astro,postgres,mysql,redis,docker&theme=dark" />
-  <img src="https://skillicons.dev/icons?i=laravel,php,vue,ts,tailwind,swift,astro,postgres,mysql,redis,docker&theme=light" alt="Laravel, PHP, Vue, TypeScript, Tailwind CSS, Swift, Astro, PostgreSQL, MySQL, Redis, Docker" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php,ts,js,python,swift,bash,html,css&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=php,ts,js,python,swift,bash,html,css&theme=light" alt="PHP, TypeScript, JavaScript, Python, Swift, Bash, HTML, CSS" />
+</picture>
+
+**Backend**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=laravel,nodejs,django,fastapi&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=laravel,nodejs,django,fastapi&theme=light" alt="Laravel, Node.js, Django, FastAPI" />
+</picture>
+
+**Frontend**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue,react,nextjs,astro,tailwind,pinia,vite&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=vue,react,nextjs,astro,tailwind,pinia,vite&theme=light" alt="Vue, React, Next.js, Astro, Tailwind CSS, Pinia, Vite" />
+</picture>
+
+**Data and infrastructure**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,githubactions,vercel,git&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,docker,githubactions,vercel,git&theme=light" alt="PostgreSQL, MySQL, Redis, Docker, GitHub Actions, Vercel, Git" />
 </picture>
 
 ## GitHub activity
