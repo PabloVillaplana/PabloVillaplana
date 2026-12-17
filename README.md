@@ -29,6 +29,37 @@ I also own [Mucamas Costa Rica](https://mucamas.cr/), a cleaning company.
 - **Pitmio**: SaaS for small car and motorcycle repair shops, with work orders, payments, appointments and maintenance reminders.
 - **Twyno**: iOS fitness app that turns InBody scans and a nutrition plan into daily goals.
 
+## 🤖 AI agents and harnesses
+
+I don't just prompt models, I build the harness around them: the rules, memory, tools and guardrails that let agents do real work on my products.
+
+<p>
+  <a href="https://claude.com/claude-code"><img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code" /></a>
+  <a href="https://chatgpt.com"><img src="https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge" alt="ChatGPT" /></a>
+  <a href="https://github.com/openai/codex"><img src="https://img.shields.io/badge/Codex-000000?style=for-the-badge" alt="Codex" /></a>
+  <a href="https://github.com/NousResearch/hermes-agent"><img src="https://img.shields.io/badge/Hermes_Agent-6E56CF?style=for-the-badge" alt="Hermes Agent" /></a>
+  <a href="https://modelcontextprotocol.io"><img src="https://img.shields.io/badge/MCP-333333?style=for-the-badge&logo=modelcontextprotocol&logoColor=white" alt="MCP" /></a>
+  <a href="https://composio.dev"><img src="https://img.shields.io/badge/Composio-1F8F4E?style=for-the-badge" alt="Composio" /></a>
+</p>
+
+```mermaid
+flowchart LR
+    me([Me]) --> profiles
+    subgraph harness [My agent harness]
+        rules[Shared rules and skills] --> profiles[Isolated agent profiles]
+        memory[(Layered memory)] <--> profiles
+        profiles --> guards{Guardrail hooks}
+    end
+    models[Claude and OpenAI models] <--> profiles
+    guards --> tools[Apps through MCP]
+    guards --> code[Code and products]
+```
+
+- **Isolated profiles:** each agent has its own rules, memory, sessions and app access, so contexts never mix.
+- **Memory that lasts:** architecture, decisions and handoffs live in each repo, where Hermes, Claude Code and Codex can all read them.
+- **Rules as code:** behavior, skills and config are versioned in git and built into every profile.
+- **Guardrails:** hooks check sensitive actions before an agent can run them.
+
 ## Tech I build with
 
 **Languages**
