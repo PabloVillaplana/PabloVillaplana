@@ -6,7 +6,12 @@
 
 Software developer from Costa Rica 🇨🇷. I build SaaS for small businesses and iOS apps, and I share the progress and real numbers of each one in public.
 
-[Website](https://pablovillaplana.me) · [X](https://x.com/villaplanajp) · [LinkedIn](https://www.linkedin.com/in/juan-pablo-villaplana-corrales-4655a05a/) · [Instagram](https://www.instagram.com/pablovillaplanabuilder/)
+<p>
+  <a href="https://pablovillaplana.me"><img src="https://img.shields.io/badge/pablovillaplana.me-E8501A?style=for-the-badge&logo=astro&logoColor=white" alt="Website" /></a>
+  <a href="https://x.com/villaplanajp"><img src="https://img.shields.io/badge/@villaplanajp-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://www.linkedin.com/in/juan-pablo-villaplana-corrales-4655a05a/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/pablovillaplanabuilder/"><img src="https://img.shields.io/badge/@pablovillaplanabuilder-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+</p>
 
 ## Shipped
 
